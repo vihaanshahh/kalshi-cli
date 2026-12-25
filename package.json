@@ -1,0 +1,25 @@
+{
+  "name": "kalshi-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A command-line client for Kalshi prediction markets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihaanshahh/kalshi-cli.git"
+  },
+  "type": "module",
+  "files": [
+    "bin/kalshi.js",
+    "src/*.js"
+  ],
+  "bin": {
+    "kalshi": "./bin/kalshi.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/kalshi.js",
+    "test": "node --test"
+  }
+}

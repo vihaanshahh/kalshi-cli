@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+*.pem
+*.key
+*.p8
+*.txt
+.env
+.env.*
+.npmrc
+.kalshi-*/
+.config/kalshi-cli/
+*.p12
+*.pfx
+*.tgz
